@@ -1,0 +1,49 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+out/
+
+# Avalonia designer cache
+*.axaml.cs.cache
+*.g.cs
+*.g.i.cs
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+*.nuspec
+
+# Logs
+*.log
+
+# System
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# JSON store (если apps.json Ч пользовательские данные)
+apps.json
+
+# IDE-specific
+.idea/
+*.vscode/
+*.DS_Store
+
+# ReSharper
+*.DotSettings.user
+
+# Rider
+.idea/
+*.sln.iml
+
+# Git
+*.orig
+*.rej
+
